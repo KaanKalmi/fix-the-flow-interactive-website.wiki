@@ -39,4 +39,6 @@ Naar:
 
 ![image](https://github.com/KaanKalmi/fix-the-flow-interactive-website/assets/144000125/c1bb259b-2ff5-4cd2-8abb-61912fba59e9)
 
-Het begint steeds meer te lijken op wat krijn had vroeg alleen het probleem is dat het niet animeert on click maar on page reload
+Het begint steeds meer te lijken op wat krijn had vroeg alleen het probleem is dat het niet animeert on click maar on page reload, met als doel voor volgende week om het in ieder geval te laten werken zodat de kaarten als het ware worden gegooit uit mijn scherm per beantwoordde vraag. 
+
+**VOORBEELD: [throwing card animation ](https://thewebshowcase.withgoogle.com/)**
