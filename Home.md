@@ -6,7 +6,7 @@ Ontwerp en maak een interactieve website voor een opdrachtgever.
 
 In het college S05W1-01-Sprintplanning-interactie-en-wireflows krijg je uitleg over de opdracht. In de workshop S05W1-02-Programming-interaction leer je hoe je met CSS en JS interactie codeert.
 
-## Dfinitions of done:
+## Definitions of done:
 
 Deze opdracht is done als:
 
