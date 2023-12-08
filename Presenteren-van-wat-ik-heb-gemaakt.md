@@ -15,7 +15,7 @@ Mijn repository van interactive website was nog niet klaar, er zat een hele grot
 
  Ze vroegen me hoe ik het heb gemaakt en geleerd heb en vertelde ik ze gewoon dat ik keek naar de voorbeeld code en vervolgens opzocht wat ik nodig had via mdn docs en alles ging lezen om het te begrijpen, daarna had ik het zelf geprobeert en lukte het me na 2 keer proberen (de 1ste had ik 2 keer dezelfde naam en ik wist niet dat dat niet mocht).
 
-**De ontvangen issues op de repo van ui-event:**
+### De ontvangen issues op de repo van ui-event:
 
 ![image](https://github.com/KaanKalmi/fix-the-flow-interactive-website/assets/144000125/a0d98908-3ebf-4041-8b31-47ba07cbd838)
 
