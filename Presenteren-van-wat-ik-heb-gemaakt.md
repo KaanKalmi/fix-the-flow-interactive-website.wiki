@@ -1,0 +1,36 @@
+## presentatie
+
+### groepje:
+
+* anouk
+* badr
+* metehan
+* anna-kyra
+* kaan
+
+### Wat ik heb gepresenteert:
+
+Mijn repository van interactive website was nog niet klaar, er zat een hele grote bug in dus heb ik de ui events repository laten zien:
+[De site](https://kaankalmi.github.io/fix-the-flow-ui-events/)
+
+De ontvangen issues:
+
+![image](https://github.com/KaanKalmi/fix-the-flow-interactive-website/assets/144000125/a0d98908-3ebf-4041-8b31-47ba07cbd838)
+
+![image](https://github.com/KaanKalmi/fix-the-flow-interactive-website/assets/144000125/93867b3a-e893-42bb-b911-cd54154308e9)
+
+![image](https://github.com/KaanKalmi/fix-the-flow-interactive-website/assets/144000125/04d19b70-5747-436c-b5dd-913d669af043)
+
+Hierna liet ik ze wel mijn interactive website zien  en probeerde ze mijn code te fixen, wat niet lukte.
+
+Krijn kwam vervolgens met the golden tip: 
+
+Zorg ervoor dat je HTML eerst duidelijk en bruikbaar is voordat je de css maakt.
+
+Hierdoor ging mijn site van:
+
+![image](https://github.com/KaanKalmi/fix-the-flow-interactive-website/assets/144000125/02472c37-36c4-4d26-9121-f5fa6ceb90c2)
+
+Naar:
+
+![image](https://github.com/KaanKalmi/fix-the-flow-interactive-website/assets/144000125/c1bb259b-2ff5-4cd2-8abb-61912fba59e9)
