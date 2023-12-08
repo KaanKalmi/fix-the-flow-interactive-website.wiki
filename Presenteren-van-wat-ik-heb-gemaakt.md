@@ -13,7 +13,7 @@
 Mijn repository van interactive website was nog niet klaar, er zat een hele grote bug in dus heb ik de ui events repository laten zien:
 [De site](https://kaankalmi.github.io/fix-the-flow-ui-events/)
 
-De ontvangen issues:
+**De ontvangen issues:**
 
 ![image](https://github.com/KaanKalmi/fix-the-flow-interactive-website/assets/144000125/a0d98908-3ebf-4041-8b31-47ba07cbd838)
 
@@ -23,9 +23,13 @@ De ontvangen issues:
 
 Hierna liet ik ze wel mijn interactive website zien  en probeerde ze mijn code te fixen, wat niet lukte.
 
-Krijn kwam vervolgens met the golden tip: 
+Krijn kwam vervolgens met **the golden tip**: 
 
 Zorg ervoor dat je HTML eerst duidelijk en bruikbaar is voordat je de css maakt.
+
+hierdoor is de site van mij zonder CSS zo geworden:
+
+![image](https://github.com/KaanKalmi/fix-the-flow-interactive-website/assets/144000125/e8d439c4-72ad-4ed4-998d-83ea30827db8)
 
 Hierdoor ging mijn site van:
 
