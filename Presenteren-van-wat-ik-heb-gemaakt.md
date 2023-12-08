@@ -11,7 +11,7 @@
 ### Wat ik heb gepresenteert:
 
 Mijn repository van interactive website was nog niet klaar, er zat een hele grote bug in dus heb ik de ui events repository laten zien:
-[De site](https://kaankalmi.github.io/fix-the-flow-ui-events/)
+[De site](https://kaankalmi.github.io/fix-the-flow-ui-events/) Ze vroegen me hoe ik het heb gemaakt en geleerd heb en vertelde ik ze gewoon dat ik keek naar de voorbeeld code en vervolgens opzocht wat ik nodig had via mdn docs en alles ging lezen om het te begrijpen, daarna had ik het zelf geprobeert en lukte het me na 2 keer proberen (de 1ste had ik 2 keer dezelfde naam en ik wist niet dat dat niet mocht)
 
 **De ontvangen issues:**
 
