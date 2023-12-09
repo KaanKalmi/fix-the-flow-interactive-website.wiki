@@ -2,8 +2,8 @@
 
 ## Ontwerp (before feedback)
 
-![image](https://github.com/KaanKalmi/fix-the-flow-interactive-website/assets/144000125/71d15cc4-99f7-466a-b119-fb035a07d29a)
-![image](https://github.com/KaanKalmi/fix-the-flow-interactive-website/assets/144000125/f411ee27-9469-4c62-bfe8-da132ce6fe34)
+![image](https://github.com/KaanKalmi/fix-the-flow-interactive-website/assets/144000125/674c5de2-90a7-46a5-b632-22142f8c4102)
+![image](https://github.com/KaanKalmi/fix-the-flow-interactive-website/assets/144000125/08ddf564-9b7c-4efd-9cb0-9c2e1e3e683d)
 
 ### Wireflow (before feedback)
 
