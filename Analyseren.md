@@ -2,7 +2,7 @@
 
 ### Project board
 
-[Project board](### Project board)
+[Project board](https://github.com/users/KaanKalmi/projects/5)
 
 ### User story
 
