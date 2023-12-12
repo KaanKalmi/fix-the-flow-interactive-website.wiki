@@ -8,3 +8,10 @@
 ### Wireflow (before feedback)
 
 ![image](https://github.com/KaanKalmi/fix-the-flow-interactive-website/assets/144000125/1a976f8b-191a-40ec-aec8-821d386eeb53)
+
+
+# Inspiratie
+
+### Anna`s [landing page suggestie](https://nl.pinterest.com/pin/790944753334543946/):
+
+![image](https://github.com/KaanKalmi/fix-the-flow-interactive-website/assets/144000125/fc478ecd-0aaf-4298-8919-eaa3ba9f1d2a)
