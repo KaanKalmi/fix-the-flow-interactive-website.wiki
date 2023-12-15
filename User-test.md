@@ -12,17 +12,21 @@
 ## De tester:
 
 * Badr
+* Fatih
 
-## Wat ik wil dat Badr test:
+## Wat ik wil dat de testers testen:
 
 > De duidelijkheid van mijn site in het algemeen wat betreft het gaan van de homepage naar calculator page en daarbij ook de formulier invullen.
 
-## Hoe heb ik mijn site met Badr getest?
+## Hoe heb ik mijn site met de tweedejaars getest?
 
  Ik heb badr scenario 1 gegeven en liet hem door de site heen klikken, hij ging er vrij snel doorheen en vond het duidelijk genoeg hoe je bij de calculator kwam, hierbij heeft hij de vragen beantwoord en vroeg ik hem of hij het duidelijk vond.
+
 ## Uitslag:
 
 * Badr uitslag:
 > De site is duidelijk genoeg het enige dat een beetje onduidelijk is is dat mijn vragenlijst geen nummering heeft waardoor de gebruiker niet weet hoeveel vragen er zijn en hoeveel er zijn beantwoord.
 
+* Fatih uitslag:
+> De website kan meer T.L.C krijgen, margins, paddings, mobile design, maak je niet teveel druk om JS, je hebt nog 1 sprint om die functie af te maken dus niet stressen. Zorg ervoor dat je de basis al af hebt wat betreft informatie etc voordat je echt de hele interactie afmaakt, want je mist een aantal stappen.
 
