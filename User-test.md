@@ -9,9 +9,13 @@
 
 * Scenario 2: Je wilt als vaste klant van de tool de nieuwe interactieve berekening gebruiken, hierbij log je opnieuw in en probeer je de berekenpagina te vinden en gebruiken.
 
-## De users:
+## De tester:
 
 * Badr
+
+## Wat ik wil dat Badr test:
+
+> De duidelijkheid van mijn site in het algemeen wat betreft het gaan van de homepage naar calculator page en daarbij ook de formulier invullen.
 
 ## Hoe heb ik mijn site met Badr getest?
 
