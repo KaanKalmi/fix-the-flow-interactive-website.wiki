@@ -14,9 +14,9 @@
 * Badr
 * Fatih
 
-## Wat ik wil dat de testers testen:
+## Wat ik wil dat de tweedejaars testen:
 
-> De duidelijkheid van mijn site in het algemeen wat betreft het gaan van de homepage naar calculator page en daarbij ook de formulier invullen.
+> De duidelijkheid van mijn site in het algemeen wat betreft het gaan van de homepage naar calculator page en daarbij moet de gebruiker de formulier invullen.
 
 ## Hoe heb ik mijn site met de tweedejaars getest?
 
