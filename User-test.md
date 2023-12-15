@@ -20,7 +20,7 @@
 
 ## Hoe heb ik mijn site met de tweedejaars getest?
 
- Ik heb badr scenario 1 gegeven en liet hem door de site heen klikken, hij ging er vrij snel doorheen en vond het duidelijk genoeg hoe je bij de calculator kwam, hierbij heeft hij de vragen beantwoord en vroeg ik hem of hij het duidelijk vond.
+Ik heb ze de 2 scenario`s gegeven en liet hem door de site heen klikken, hij ging er vrij snel doorheen en vond het duidelijk genoeg hoe je bij de calculator kwam, hierbij heeft hij de vragen beantwoord en vroeg ik hem of hij het duidelijk vond.
 
 ## Uitslag:
 
