@@ -13,9 +13,12 @@
 
 * Badr
 
+## Hoe heb ik mijn site met Badr getest?
+
+ Ik heb badr scenario 1 gegeven en liet hem door de site heen klikken, hij ging er vrij snel doorheen en vond het duidelijk genoeg hoe je bij de calculator kwam, hierbij heeft hij de vragen beantwoord en vroeg ik hem of hij het duidelijk vond.
 ## Uitslag:
 
 * Badr uitslag:
-> Zet een nummer voor de vragen alleen de tekst verandert namelijk, hierdoor is het niet overzichtelijk over hoeveel vragen er zijn en hoeveel ik heb beantwoord.
+> De site is duidelijk genoeg het enige dat een beetje onduidelijk is is dat mijn vragenlijst geen nummering heeft waardoor de gebruiker niet weet hoeveel vragen er zijn en hoeveel er zijn beantwoord.
 
 
