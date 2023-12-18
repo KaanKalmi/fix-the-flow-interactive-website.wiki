@@ -9,7 +9,7 @@
 
 * Scenario 2: Je wilt als vaste klant van de tool de nieuwe interactieve berekening gebruiken, hierbij log je opnieuw in en probeer je de berekenpagina te vinden en gebruiken.
 
-## De tester:
+## De testers:
 
 * Badr
 * Fatih
