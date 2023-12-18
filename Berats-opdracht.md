@@ -1,6 +1,6 @@
-### feedback/feedforward:
+### feedback:
 
-### provide a natural next step:
+### feedforward:
 
 ### progressive disclosure:
 
