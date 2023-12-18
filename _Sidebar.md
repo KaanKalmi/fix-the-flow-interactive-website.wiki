@@ -6,4 +6,6 @@
 **[code/design review](https://github.com/KaanKalmi/fix-the-flow-interactive-website/wiki/Presenteren-van-wat-ik-heb-gemaakt)**
 
 **[User test](https://github.com/KaanKalmi/fix-the-flow-interactive-website/wiki/User-test)**
+
+**[Berats opdracht](https://github.com/KaanKalmi/fix-the-flow-interactive-website/wiki/Berats-opdracht)**
 # [Integreren](https://github.com/KaanKalmi/fix-the-flow-interactive-website/wiki/Integreren)
