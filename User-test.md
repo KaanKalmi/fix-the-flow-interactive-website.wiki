@@ -1,6 +1,6 @@
 ## Taken:
 
-* beoordeel voor jouw bedrijf of je handprint/footprint goed is?
+* Beoordeel voor jouw bedrijf of je handprint/footprint goed is?
 * Is de berekening interactie creatief en fijn om te gebruiken?
 
 ## Scenario`s:
