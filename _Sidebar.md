@@ -8,4 +8,6 @@
 **[User test](https://github.com/KaanKalmi/fix-the-flow-interactive-website/wiki/User-test)**
 
 **[Berats opdracht](https://github.com/KaanKalmi/fix-the-flow-interactive-website/wiki/Berats-opdracht)**
+
+**[Koops opdracht](https://github.com/KaanKalmi/fix-the-flow-interactive-website/wiki/Koop%60s-opdracht)**
 # [Integreren](https://github.com/KaanKalmi/fix-the-flow-interactive-website/wiki/Integreren)
