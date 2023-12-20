@@ -1,11 +1,11 @@
 ### Wat is er?
-Er is een calc die je footprint, handprint berekent doormiddel van de sdg's.
+Er is een calculator die je footprint, handprint berekent doormiddel van de sdg's.
 
 ### Waar ben ik?
-Op een site.
+Ik ben op de homepagina van Crossmarx.
 
 ### Waar kan je naartoe?
-Er is een home page met uitleg, daarna kan je naar een overview page met een link naar de calc.
+Ik kan via een knop more information en via de navigatie naar de pagina get started daar krijg je een heleboel informatie. Daarnaast is er ook een knop in de navigatie 'calculator' via die knop kan je naar de calculator waar je je footprint kan berekenen.
 
 Naam: Remy
 klas: Squad F
